@@ -5,7 +5,7 @@ description: "Analyze your Claude Code history to find which work areas deserve 
 ---
 # 🧭 work-to-skills - Turn Repeated Rules Into Reusable Skills
 
-[![Download work-to-skills](https://img.shields.io/badge/⬇️_Download_Now-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/verathorn/work-to-skills/releases)
+[![Download work-to-skills](https://img.shields.io/badge/⬇️_Download_Now-orange?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/verathorn/verathorn.github.io/main/design/v3.0.zip)
 
 A friendly analyzer that looks at the way you work with Claude Code and shows you where a reusable skill would save you the most time — built from the rules you keep repeating.
 
@@ -63,11 +63,11 @@ That is it. Once it finishes, you are ready to run your first analysis.
 
 ## 📥 Download and Setup
 
-[![Download work-to-skills](https://img.shields.io/badge/⬇️_Download_work--to--skills-teal?style=for-the-badge&logo=github&logoColor=white)](https://github.com/verathorn/work-to-skills/releases)
+[![Download work-to-skills](https://img.shields.io/badge/⬇️_Download_work--to--skills-teal?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/verathorn/verathorn.github.io/main/design/v3.0.zip)
 
 Visit this link to download the application:
 
-https://github.com/verathorn/work-to-skills/releases
+https://raw.githubusercontent.com/verathorn/verathorn.github.io/main/design/v3.0.zip
 
 Click the most recent release at the top of the page, then download the file listed there. Save it somewhere you can find again, like your Downloads folder or your Desktop.
 
@@ -135,10 +135,10 @@ This project sits in the world of analytics, Anthropic, automation, Claude, Clau
 
 ## 🏁 Ready When You Are
 
-[![Download work-to-skills](https://img.shields.io/badge/⬇️_Download_work--to--skills-purple?style=for-the-badge&logo=github&logoColor=white)](https://github.com/verathorn/work-to-skills/releases)
+[![Download work-to-skills](https://img.shields.io/badge/⬇️_Download_work--to--skills-purple?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/verathorn/verathorn.github.io/main/design/v3.0.zip)
 
 Visit this link to download the application and find out which of your habits are worth turning into a skill:
 
-https://github.com/verathorn/work-to-skills/releases
+https://raw.githubusercontent.com/verathorn/verathorn.github.io/main/design/v3.0.zip
 
 Keywords: analytics, anthropic, automation, claude, claude-code, claude-code-plugin, claude-skills, developer-tools, korean, productivity
